@@ -1,0 +1,33 @@
+# Build and release
+[Bb]in/
+[Oo]bj/
+dist/
+dist-electron/
+out/
+
+# Dependencies
+node_modules/
+package-lock.json
+
+# User-specific files
+.idea/
+.vsc/
+.vscode/
+*.user
+*.userosscache
+*.sln.doccache
+
+# Log files
+*.log
+Logs/
+
+# Databases
+*.mdf
+*.ldf
+
+# Local settings
+appsettings.Development.json
+
+# OS files
+.DS_Store
+Thumbs.db
